@@ -1,0 +1,17 @@
+{
+  "name": "暇をつぶすゲーム",
+  "short_name": "暇をつぶすゲーム",
+  "description": "画面いっぱいの「暇」を、タイミングよく叩いて潰す。文字通りの暇つぶしゲーム。",
+  "lang": "ja",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ffd92e",
+  "theme_color": "#ffd92e",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
