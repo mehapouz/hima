@@ -6,7 +6,7 @@
 
 `https://mehapouz.github.io/hima/`
 
-インストール不要。スマホのブラウザで開けば、すぐに遊べます。
+インストール不要。スマホのブラウザで開けばすぐに遊べます。
 
 <p>
   <img src="screenshots/title.png" width="200" alt="タイトル画面">
