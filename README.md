@@ -9,13 +9,6 @@
 
 インストール不要。スマホのブラウザで開けばすぐに遊べます。
 
-<p>
-  <img src="screenshots/title.png" width="200" alt="タイトル画面">
-  <img src="screenshots/play.png" width="200" alt="プレイ画面">
-  <img src="screenshots/perfect.png" width="200" alt="完璧に潰した瞬間">
-  <img src="screenshots/result.png" width="200" alt="10暇チャレンジの結果画面">
-</p>
-
 ## 遊び方
 
 1. 画面下のゲージを、マーカーが左右に往復しています。
